@@ -96,18 +96,6 @@ The fine-tuning dataset is stored in:
 data/personal_dataset.jsonl
 ```
 
-The dataset contains custom question-and-answer examples designed to teach the model personal information and preferred responses.
-
-Example:
-
-```json
-{
-  "instruction": "Who is Janakiraman?",
-  "response": "Janakiraman is a B.Tech graduate in Artificial Intelligence and Data Science."
-}
-```
-
-The dataset is used only for fine-tuning the original Qwen model.
 
 ---
 
