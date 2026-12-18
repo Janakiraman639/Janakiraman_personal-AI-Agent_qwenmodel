@@ -320,3 +320,15 @@ GitHub: **Janakiraman639**
 This repository contains the complete development journey of the project, from **AI fundamentals and neural networks to LLM fine-tuning and a working Personal AI Agent**.
 
 The project demonstrates the process of taking an **original Qwen model**, fine-tuning it with a custom personal dataset, and integrating the resulting **Janakiraman Fine-Tuned Model** into a full-stack AI application.
+🎥 Project Live Demo
+
+▶️ Watch the Project Demonstration:
+
+https://github.com/user-attachments/assets/d1986ed0-c702-40cf-82f9-1c98f682021b
+
+
+
+
+
+
+
